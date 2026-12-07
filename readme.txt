@@ -1,0 +1,1 @@
+PseudoGregory is a provisional designation for the microsporidian isolate 26K1 examined in this study.
